@@ -1,0 +1,6 @@
+{
+  "name": "RigForge Studio",
+  "description": "AI-powered 3D modeling, automatic skeletal rigging, skin weight inspection, and animation studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
